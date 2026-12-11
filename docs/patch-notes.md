@@ -34,3 +34,4 @@
 - patch 39 — nova nobelium — shader lab
 - patch 40 — nova nobelium — shader lab
 - patch 41 — nova nobelium — shader lab
+- patch 42 — nova nobelium — shader lab
