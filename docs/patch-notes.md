@@ -1,2 +1,3 @@
 # patch notes
 - patch 7 — nova nobelium — shader lab
+- patch 8 — nova nobelium — shader lab
