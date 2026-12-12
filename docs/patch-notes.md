@@ -64,3 +64,4 @@
 - patch 21 — nova nobelium — shader lab
 - patch 22 — nova nobelium — shader lab
 - patch 23 — nova nobelium — shader lab
+- patch 24 — nova nobelium — shader lab
