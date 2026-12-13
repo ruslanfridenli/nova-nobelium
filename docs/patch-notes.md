@@ -303,3 +303,4 @@
 - patch 75 — nova nobelium — shader lab
 - patch 76 — nova nobelium — shader lab
 - patch 77 — nova nobelium — shader lab
+- patch 78 — nova nobelium — shader lab
