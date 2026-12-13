@@ -294,3 +294,4 @@
 - patch 66 — nova nobelium — shader lab
 - patch 67 — nova nobelium — shader lab
 - patch 68 — nova nobelium — shader lab
+- patch 69 — nova nobelium — shader lab
