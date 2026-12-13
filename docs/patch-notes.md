@@ -418,3 +418,4 @@
 - patch 103 — nova nobelium — shader lab
 - patch 104 — nova nobelium — shader lab
 - patch 105 — nova nobelium — shader lab
+- patch 106 — nova nobelium — shader lab
